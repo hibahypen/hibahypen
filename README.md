@@ -1,191 +1,113 @@
+<!-- ================================================================ -->
+<!--  HIBA OUAFI · GitHub profile README (v2)                          -->
+<!--  Palette : indigo #2E1A87 · violet #5B4CDB · teal #0D9488          -->
+<!--  Lisible en thème clair ET sombre (aucun fond pastel)              -->
+<!-- ================================================================ -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:99F6E4,40:93C5FD,100:A78BFA&section=header" width="100%" alt="Electric Breeze header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:2E1A87,55:5B4CDB,100:0D9488&section=header&text=Hiba%20OUAFI&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Data%20Engineering%20%C2%B7%20Big%20Data%20%C2%B7%20Applied%20AI&descSize=18&descAlignY=58" width="100%" alt="Hiba OUAFI — Data Engineering, Big Data, Applied AI" />
 
-<img src="./assets/avatar.svg" width="210" alt="Hiba Ouafi's animated avatar" />
-
-# Hiba OUAFI
-
-**BIG DATA · DATA ENGINEERING · ANALYTICS · AI**
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=680&lines=Turning+data+into+meaningful+insights;Exploring+intelligent+and+distributed+systems;Engineering+data.+Designing+intelligence." alt="Animated introduction" />
+**I build data pipelines and machine-learning solutions that turn raw data into decisions.**
 
 <br/>
 
-![MSc Big Data](https://img.shields.io/badge/MSc-Big_Data-E0F2FE?style=flat-square&labelColor=2563EB)
-![Casablanca](https://img.shields.io/badge/Based_in-Casablanca-CCFBF1?style=flat-square&labelColor=0F766E)
-![PFE 2027](https://img.shields.io/badge/PFE_2027-Open_to_opportunities-EDE9FE?style=flat-square&labelColor=7C3AED)
+![Status](https://img.shields.io/badge/PFE_2027-Open_to_opportunities-0D9488?style=for-the-badge)
+![Location](https://img.shields.io/badge/Casablanca-Morocco-5B4CDB?style=for-the-badge)
 
 <br/>
 
-[LinkedIn](https://www.linkedin.com/in/hiba-ouafi-884358295/) · [Email](mailto:hibaouafi1@gmail.com) · [Repositories](https://github.com/hibahypen?tab=repositories)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-5B4CDB?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hiba-ouafi-884358295/)
+[![Email](https://img.shields.io/badge/Email-hibaouafi1%40gmail.com-5B4CDB?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hibaouafi1@gmail.com)
 
 </div>
 
----
+<br/>
 
-## 01 — Beyond the data
+## At a glance
 
-> Curiosity drives my questions. Data shapes my answers. Engineering turns them into solutions.
-
-I'm a Master's student in **Big Data** at the Faculty of Sciences Ben M'Sik, Hassan II University, Casablanca.
-
-My interests lie at the intersection of data engineering, analytics and artificial intelligence. I enjoy exploring complex problems, designing data-driven solutions and transforming information into meaningful, actionable insights.
-
-I approach technology with analytical thinking, intellectual curiosity and a continuous learning mindset.
-
-**Current focus:** real-time data processing, applied machine learning, distributed systems and business intelligence.
+| | |
+| :--- | :--- |
+| **Now** | Master in Data Science & Big Data, Faculty of Sciences Ben M'Sik, Hassan II University of Casablanca |
+| **Looking for** | A 6-month end-of-studies internship (PFE) starting early 2027 |
+| **Target roles** | Data Engineering · Big Data · Data Science |
+| **Focus** | Streaming and distributed systems, applied machine learning, business intelligence |
 
 ---
 
-## 02 — My technical universe
+## About
 
-| Domain | Focus | Tools |
+I'm drawn to problems where data is large, messy or arrives in real time. I like building the whole chain:
+ingesting events, processing them reliably, modelling them, and presenting the result in a form people can act on.
+
+My approach is simple: start from the question, prototype quickly, then make it robust and document the trade-offs.
+
+---
+
+## Technical stack
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-5B4CDB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-5B4CDB?style=flat-square&logo=postgresql&logoColor=white) |
+| **Data engineering** | ![Kafka](https://img.shields.io/badge/Apache_Kafka-5B4CDB?style=flat-square&logo=apachekafka&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-5B4CDB?style=flat-square&logo=fastapi&logoColor=white) |
+| **Data science & ML** | ![Pandas](https://img.shields.io/badge/Pandas-5B4CDB?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-5B4CDB?style=flat-square&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-5B4CDB?style=flat-square&logo=scikitlearn&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-5B4CDB?style=flat-square&logo=jupyter&logoColor=white) |
+| **BI & visualization** | ![Tableau](https://img.shields.io/badge/Tableau-5B4CDB?style=flat-square&logo=tableau&logoColor=white) |
+| **Tools & embedded** | ![Git](https://img.shields.io/badge/Git-5B4CDB?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-5B4CDB?style=flat-square&logo=github&logoColor=white) ![Arduino](https://img.shields.io/badge/Arduino-5B4CDB?style=flat-square&logo=arduino&logoColor=white) |
+
+---
+
+## Selected projects
+
+| Project | What it does | Stack | Context |
+| :--- | :--- | :--- | :--- |
+| **[Customer Lifetime Value & Segmentation](https://github.com/hibahypen?tab=repositories)** | Estimates customer value and segments customers by behaviour to support business decisions. | Python · Pandas · scikit-learn | Internship · 2025 |
+| **[Real-Time Data Streaming](https://github.com/hibahypen?tab=repositories)** | Event-driven processing with Kafka: topic partitioning and consumer-group coordination. | Apache Kafka · Python | Academic · 2026 |
+| **[Microservices & Authentication](https://github.com/hibahypen?tab=repositories)** | Authentication service and API gateway inside a distributed microservices architecture. | FastAPI · REST | Academic · 2026 |
+| **[BI & Interactive Dashboards](https://github.com/hibahypen?tab=repositories)** | Turns complex datasets into interactive dashboards built for decision-making. | Tableau · Analytics | Academic · 2026 |
+| **[Steganography Detection](https://github.com/hibahypen?tab=repositories)** | Detects hidden content in images shared on social networks, trained on a ~32 GB Kaggle dataset. | Python · ML · Google Colab | Academic (PFA) |
+
+<sub>Each title currently points to my repositories page; direct links to each project are being added.</sub>
+
+---
+
+## How I work
+
+| 1 · Collect | 2 · Process | 3 · Model | 4 · Deliver |
+| :--- | :--- | :--- | :--- |
+| Sources, APIs, event streams | Clean, transform, validate | Features, training, evaluation | Dashboards, APIs, insights |
+| `Kafka` | `Python` `Pandas` | `scikit-learn` | `Tableau` `FastAPI` |
+
+---
+
+## Education
+
+| Period | Programme | Institution |
 | :--- | :--- | :--- |
-| Data Engineering | Streaming, pipelines, event-driven systems | Python · Apache Kafka |
-| Artificial Intelligence | Predictive modeling, machine learning | Python · scikit-learn |
-| Data Analytics & BI | Exploration, segmentation, visualization | Pandas · Tableau |
-| Distributed Systems | APIs, authentication, microservices | FastAPI · Git · GitHub |
-| IoT | Sensor acquisition and prototyping | Arduino |
+| 2025 – present | **Master in Data Science & Big Data** | Faculty of Sciences Ben M'Sik, Hassan II University |
+| 2022 – 2025 | **Licence in Mathematical Sciences & Computer Science (SMI)** | Faculty of Sciences Ben M'Sik, Hassan II University |
 
 ---
 
-## 03 — From data to impact
+## Contact
+
+> [!NOTE]
+> **Open to a PFE internship in 2027** (Data Engineering, Big Data, Data Science) and to collaborative projects.
+
+- LinkedIn: [hiba-ouafi](https://www.linkedin.com/in/hiba-ouafi-884358295/)
+- Email: [hibaouafi1@gmail.com](mailto:hibaouafi1@gmail.com)
+- GitHub: [hibahypen](https://github.com/hibahypen)
 
 <div align="center">
 
-<img src="./assets/pipeline.svg" width="100%" alt="Animated data pipeline: collect, process, learn, deliver" />
-
-<sub>Transforming raw information into intelligent, actionable solutions.</sub>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:0D9488,45:5B4CDB,100:2E1A87&section=footer" width="100%" alt="" />
 
 </div>
 
----
-
-## 04 — Selected work
-
-*A curated selection of projects at the intersection of Data Engineering, Artificial Intelligence, and Business Analytics.*
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<h3>01 / Customer Intelligence</h3>
-
-<strong>Customer Lifetime Value &amp; Segmentation</strong>
-
-<p>Exploring customer behavior through customer value estimation and data-driven segmentation to support business decision-making.</p>
-
-<code>Python</code>
-<code>Analytics</code>
-<code>Machine Learning</code>
-
-<p><sub>Internship Project · 2025</sub></p>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>02 / Streaming Systems</h3>
-
-<strong>Real-Time Data Streaming</strong>
-
-<p>Exploring distributed event processing, message partitioning and consumer group coordination with Apache Kafka.</p>
-
-<code>Apache Kafka</code>
-<code>Python</code>
-<code>Streaming</code>
-
-<p><sub>Academic Project · 2026</sub></p>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<h3>03 / Distributed Architecture</h3>
-
-<strong>Microservices &amp; Authentication</strong>
-
-<p>Designing authentication services and exploring API gateways within a distributed microservices architecture.</p>
-
-<code>FastAPI</code>
-<code>REST API</code>
-<code>Microservices</code>
-
-<p><sub>Academic Project · 2026</sub></p>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>04 / Visual Intelligence</h3>
-
-<strong>Business Intelligence &amp; Dashboards</strong>
-
-<p>Transforming complex datasets into interactive dashboards and meaningful visual insights for decision-making.</p>
-
-<code>Tableau</code>
-<code>Data Analytics</code>
-<code>BI</code>
-
-<p><sub>Academic Project · 2026</sub></p>
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-[Explore my repositories →](https://github.com/hibahypen?tab=repositories)
-
-</div>
-
----
-
-## 05 — Engineering toolkit
-
-<div align="center">
-
-**Core Technologies**
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=python,kafka,fastapi,git,github,arduino&theme=light" alt="Python, Kafka, FastAPI, Git, GitHub, Arduino" />
-
-<br/><br/>
-
-**Data, Analytics & Intelligence**
-
-<br/>
-
-![Pandas](https://img.shields.io/badge/Pandas-6366F1?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-0D9488?style=flat-square&logo=numpy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-7C3AED?style=flat-square&logo=scikitlearn&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-2563EB?style=flat-square&logo=tableau&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-0891B2?style=flat-square&logo=jupyter&logoColor=white)
-
-</div>
-
----
-
-## 06 — Let's connect
-
-<div align="center">
-
-### Let's turn ideas into meaningful solutions.
-
-**Open to PFE internship opportunities in 2027 and collaborative projects.**
-
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hiba-ouafi-884358295/)
-[![Email](https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hibaouafi1@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-0F766E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hibahypen)
-
-<br/>
-
-*Engineering data. Designing intelligence. Creating impact.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=95&color=0:A78BFA,45:93C5FD,100:99F6E4&section=footer" width="100%" alt="Electric Breeze footer" />
-
-</div>
+<!--
+CHECKLIST
+1. Remplacer chaque lien de projet (https://github.com/hibahypen?tab=repositories)
+   par le lien du dépôt correspondant, puis supprimer la ligne <sub> sous le tableau.
+2. Si possible, ajouter un résultat chiffré par projet dans la colonne "What it does".
+3. L'avatar n'est plus dans le README (il apparaît déjà à gauche de ton profil).
+   Pour le remettre : <img src="./assets/avatar.svg" width="160" alt="Hiba Ouafi" />
+-->
