@@ -11,7 +11,7 @@
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-E0F2FE?style=flat-square&logo=linkedin&logoColor=white&labelColor=2563EB)](https://www.linkedin.com/in/hiba-ouafi-884358295/)
-[![Email](https://img.shields.io/badge/Email-Contact-EDE9FE?style=flat-square&logo=gmail&logoColor=white&labelColor=7C3AED)](mailto:hibaouafi1@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Contact-EDE9FE?style=flat-square&logo=gmail&logoColor=white&labelColor=7C3AED)](https://mail.google.com/mail/?view=cm&fs=1&to=hibaouafi1@gmail.com&su=PFE%202027%20-%20Hiba%20OUAFI)
 [![GitHub](https://img.shields.io/badge/GitHub-Repositories-CCFBF1?style=flat-square&logo=github&logoColor=white&labelColor=0F766E)](https://github.com/hibahypen?tab=repositories)
 
 </div>
